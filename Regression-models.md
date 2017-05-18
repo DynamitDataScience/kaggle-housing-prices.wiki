@@ -7,9 +7,11 @@
 Here we list a few common regression models, discuss when you may want to use each method, and link resources for learning more about them. We will also mention how these methods are exposed via the `scikit-learn` API. 
 
 ### Linear regression
-**Linear regression** is the simplest and, perhaps, most common regression technique in the universe. Some may think of it like some stone-age tool that we as a society have moved beyond. This is a mistake. Linear regression, when used appropriately, continues to be a very powerful tool. 
+**Linear regression** is the simplest and, perhaps, most common regression technique in the universe. Some may think of it like some stone-age tool that we as a society have moved beyond. This is a mistake. Linear regression, when used appropriately, continues to be a very powerful tool. We will go into this model in a little more depth because many of the concepts here are common to lots of machine-learning models--at least in spirit. It's worth understanding this one well, because it will make understanding the other models easier too.
 
-So what is a linear regression model? Well, here's a made-up one:
+#### What is a linear regression model? 
+
+Here's a made-up linear regression model:
 
 (Housing Sale Price) = $100,000 + $7,000 * (Number of Bedrooms)
 
@@ -17,7 +19,12 @@ This linear model says that the Housing Sale Price is 100k plus 7k for each bedr
 
 Now, in principle, you could have lots of input variables--even hundreds or thousands! Each of these would capture something about how the response variable is related to the input variables, and each would have an associated parameter. For example we could augment the above model like:
 
-(Housing Sale Price) = $100,000 + $7,000 * (Number of Bedrooms) 
+(Housing Sale Price) = $100,000 
+                     + $7,000 * (Number of Bedrooms) 
                      + $3/ft^2 * (Square Feet)
 
-This model asserts that for each additional square foot, the predicted sale price goes up by $3. 
+This model asserts that for each additional square foot, the predicted sale price goes up by $3. Simple stuff.
+
+You probably noticed that I just arbitrarily assigned numbers for the coefficients 100k, 7k and $3/ft^2. It's very unlikely that these are going to be the "best" choices for the coefficients if we want to describe actual housing sale prices. 
+
+
