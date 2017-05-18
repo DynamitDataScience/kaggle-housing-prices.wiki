@@ -25,9 +25,20 @@ Now, in principle, you could have lots of input variables--even hundreds or thou
 
 This model asserts that for each additional square foot, the predicted sale price goes up by $3. Simple stuff.
 
-#### Fitting the model
-
 You probably noticed that I just arbitrarily assigned numbers for the coefficients 100k, 7k and $3/ft^2. It's very unlikely that these are going to be the "best" choices for the coefficients if we want to use our model to describe actual housing sale prices. In machine-learning / statistics the way to proceed is to get some data on actual housing sales and choose the coefficients so that the our model "fits" the data the best. In other words, we choose coefficients so that the error of the model in predicting actual housing prices is minimized. This process is called _model fitting_. There are several ways to fit models, and we won't go into details here. But, by all means, feel free to go down the [rabbit hole](https://en.wikipedia.org/wiki/Gradient_descent).
+
+#### When to use linear regression models
+
+Use linear regression models when:
+1. You know what input variables are going to be important. As in our example, this technique requires you to "build in" all the input variables that the response variable can depend upon. For example, maybe (Home Sale Price) depends upon the product (Number of Bedrooms) * (Square Feet). Since we didn't put this into our equation above, the model cannot "learn" this relationship. Other models can figure this stuff out.
+2. You want to be able to easily interpret the model results. With the linear regression model given above, it's really easy to say, "On average, sale price goes up by about $3 for each additional square foot." This is easy because the model equation is so simple. Some models do not have this ease of interpretability.
+
+#### Linear regression in `scikit-learn`
+
+In `scikit-learn`, linear models are accessed in the `linear_models` package:
+```python
+from sklearn import linear_models
+```
 
 
 
