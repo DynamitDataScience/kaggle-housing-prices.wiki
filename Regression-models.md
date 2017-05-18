@@ -17,6 +17,7 @@ This linear model says that the Housing Sale Price is 100k plus 7k for each bedr
 
 Now, in principle, you could have lots of input variables--even hundreds or thousands! Each of these would capture something about how the response variable is related to the input variables, and each would have an associated parameter. For example we could augment the above model like:
 
-(Housing Sale Price) = $100,000 + $7,000 * (Number of Bedrooms) + $3/ft^2 * (Square Feet)
+(Housing Sale Price) = $100,000 + $7,000 * (Number of Bedrooms) 
+                     + $3/ft^2 * (Square Feet)
 
 This model asserts that for each additional square foot, the predicted sale price goes up by $3. 
