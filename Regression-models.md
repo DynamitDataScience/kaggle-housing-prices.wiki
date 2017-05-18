@@ -38,7 +38,15 @@ Use linear regression models when:
 In `scikit-learn`, linear models are accessed in the `linear_models` package:
 ```python
 from sklearn import linear_models
+
+model = linear_model.LinearRegression()
 ```
+A clear example can be found [here](http://scikit-learn.org/stable/auto_examples/linear_model/plot_ols.html#sphx-glr-auto-examples-linear-model-plot-ols-py).
+
+#### Resources
+
+* General discussion of linear regression: https://en.wikipedia.org/wiki/Linear_regression
+* Scikit-learn documentation: http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html
 
 
 
