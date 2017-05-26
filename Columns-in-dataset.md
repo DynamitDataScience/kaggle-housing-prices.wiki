@@ -1,6 +1,8 @@
-| col | Name       | Data type | 
-| ----|------------|-----------| 
-| 0   | MSSubClass | categorical |
+`categorical_features=[0, ])`
+
+| col | Name          | Data type   | 
+| ----|---------------|-------------| 
+| 0   | MSSubClass    | categorical |
 | 1   | LotFrontage | |
 | 2   | LotArea | |
 | 3   | OverallQual | |
